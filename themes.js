@@ -198,3 +198,22 @@ var LB_COUNTRY_LANG = {
   SA:'ar',EG:'ar',AE:'ar',MA:'ar',DZ:'ar',TN:'ar',JO:'ar',LB:'ar',IQ:'ar',KW:'ar',QA:'ar',OM:'ar',BH:'ar',
   IL:'he', IN:'hi', CN:'zh',TW:'zh',HK:'zh',SG:'zh', JP:'ja', KR:'ko', VN:'vi', ID:'id', PH:'tl', KE:'sw',TZ:'sw',UG:'sw'
 };
+
+/* Link previews — one card + one small page per theme (built by tools/make_og.py).
+ *   title/desc  what chat apps show under the image     line  the headline on the card
+ *   big         optional hero instead of the heart orb ('2027' or 'LOVE')   tagline  optional small line under the headline
+ *   kicker      optional small label above the headline
+ */
+var LB_OG = {
+  classic:     { title: 'You’ve been love bombed 💌', desc: 'Someone sent you a love bomb. Open it.', line: 'Someone just sent you a love bomb.' },
+  nye:         { title: 'A New Year’s love bomb for you 🥂', desc: 'Someone is sending you love into 2027. Open it before midnight.', line: 'Someone is sending you love into 2027.', big: '2027', kicker: 'A New Year’s love bomb' },
+  friend:      { title: 'A friend sent you a love bomb 🤝', desc: 'No romance — just proof that someone has your back.', line: 'A friend just sent you a love bomb.' },
+  kids:        { title: 'Someone sent you a gentle love bomb 🧸', desc: 'Soft, simple and safe for all ages.', line: 'Someone sent you a gentle love bomb.' },
+  philly:      { title: 'A love bomb from Philly 💗', desc: 'Love, out loud — from the City of Brotherly Love.', line: 'Someone in Philly sent you a love bomb.', big: 'LOVE' },
+  nyc:         { title: 'A love bomb from New York 🏙️', desc: 'Out of 8 million people, someone stopped to send love to you.', line: 'Someone in New York sent you a love bomb.' },
+  usa:         { title: 'A love bomb from across the country 🇺🇸', desc: 'Coast to coast, someone stopped their day for you.', line: 'Love from across the country — for you.' },
+  lgbtq:       { title: 'Love is love — and someone sent you some 🏳️‍🌈', desc: 'From chosen family, with pride.', line: 'Love is love. Someone sent you some.' },
+  world:       { title: 'Someone sent you love, in your language 🌍', desc: 'Te quiero · Je t’aime · Ti voglio bene · 我爱你 · 사랑해', line: 'Someone sent you love, in your language.', tagline: 'Te quiero · Je t’aime · Ti voglio bene · Ich hab dich lieb · 我爱你 · 사랑해' },
+  redballoons: { title: '99 balloons. One message: choose love 🎈', desc: 'A love bomb inspired by 99 Luftballons.', line: '99 balloons. One message: choose love.' },
+  starwars:    { title: 'A transmission from a galaxy far, far away ✨', desc: 'One message got through: you are loved.', line: 'From a galaxy far, far away: you are loved.' }
+};

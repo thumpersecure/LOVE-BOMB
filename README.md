@@ -24,28 +24,32 @@ The answer has never once been *worse*. A love bomb is that idea, sent on purpos
 
 A live countdown to midnight in the visitor's own time zone, heart-shaped fireworks, an Auld Lang Syne soundtrack, and a deck of **love resolutions** — pick one and it goes into the message you send. At midnight the page celebrates with you.
 
-**[Send a New Year's love bomb →](https://thumpersecure.github.io/LOVE-BOMB/?v=nye)**
+**[Send a New Year's love bomb →](https://thumpersecure.github.io/LOVE-BOMB/nye/)**
 
 ## Themes
 
 | | | |
 |---|---|---|
-| 💌 [Classic](https://thumpersecure.github.io/LOVE-BOMB/) | 🥂 [NYE 2027](https://thumpersecure.github.io/LOVE-BOMB/?v=nye) | 🤝 [Friend](https://thumpersecure.github.io/LOVE-BOMB/?v=friend) |
-| 🧸 [Kid-Friendly](https://thumpersecure.github.io/LOVE-BOMB/?v=kids) | 🌍 [Around the World](https://thumpersecure.github.io/LOVE-BOMB/?v=world) | 🏳️‍🌈 [LGBTQ+](https://thumpersecure.github.io/LOVE-BOMB/?v=lgbtq) |
-| 💗 [Philly](https://thumpersecure.github.io/LOVE-BOMB/?v=philly) | 🏙️ [NYC](https://thumpersecure.github.io/LOVE-BOMB/?v=nyc) | 🇺🇸 [USA](https://thumpersecure.github.io/LOVE-BOMB/?v=usa) |
-| 🎈 [Red Balloons](https://thumpersecure.github.io/LOVE-BOMB/?v=redballoons) | ✨ [Star Wars](https://thumpersecure.github.io/LOVE-BOMB/?v=starwars) | |
+| 💌 [Classic](https://thumpersecure.github.io/LOVE-BOMB/) | 🥂 [NYE 2027](https://thumpersecure.github.io/LOVE-BOMB/nye/) | 🤝 [Friend](https://thumpersecure.github.io/LOVE-BOMB/friend/) |
+| 🧸 [Kid-Friendly](https://thumpersecure.github.io/LOVE-BOMB/kids/) | 🌍 [Around the World](https://thumpersecure.github.io/LOVE-BOMB/world/) | 🏳️‍🌈 [LGBTQ+](https://thumpersecure.github.io/LOVE-BOMB/lgbtq/) |
+| 💗 [Philly](https://thumpersecure.github.io/LOVE-BOMB/philly/) | 🏙️ [NYC](https://thumpersecure.github.io/LOVE-BOMB/nyc/) | 🇺🇸 [USA](https://thumpersecure.github.io/LOVE-BOMB/usa/) |
+| 🎈 [Red Balloons](https://thumpersecure.github.io/LOVE-BOMB/redballoons/) | ✨ [Star Wars](https://thumpersecure.github.io/LOVE-BOMB/starwars/) | |
 
-**Around the World** speaks 23 languages (`?v=world&lang=it`, `lang=ja`, `lang=ar`…) and picks the visitor's language by default. Old `?v=multilang` and `?v=countrylove&country=XX` links still work.
+**Around the World** speaks 23 languages (`/world/?lang=it`, `lang=ja`, `lang=ar`…) and picks the visitor's language by default. Old `?v=multilang` and `?v=countrylove&country=XX` links still work.
 
 ## Make it personal
 
 Fill in the two optional names under **“Now it's your turn”** and the link signs itself:
 
 ```
-https://thumpersecure.github.io/LOVE-BOMB/?v=nye&from=Sam&to=Alex
+https://thumpersecure.github.io/LOVE-BOMB/nye/?from=Sam&to=Alex
 ```
 
 “Sam is sending you love into 2027.” — addressed to Alex. Share it by text, WhatsApp, email, or the share sheet on your phone.
+
+## Link previews
+
+Every theme has its own preview card (`assets/og/`) and short address — `/nye/`, `/world/`, `/starwars/` … — so a shared link shows the right card in iMessage, WhatsApp, Slack and the rest. After changing a theme, run `python3 tools/make_og.py` (needs node + chromium) to rebuild the cards and theme pages.
 
 ## Ad-free music
 
@@ -53,11 +57,12 @@ Each theme plays its own soundtrack — original instrumental tracks in `assets/
 
 ## Under the hood
 
-Three files, no build step, no dependencies, no API calls:
+No build step, no dependencies, no API calls — the page runs on three files:
 
 - `index.html` — layout and styles
 - `themes.js` — every theme's words, colours, particles, music and song pick (add a theme here)
 - `app.js` — the page: opening, deck, countdown, sharing, particles, music
+- `tools/make_og.py` — builds the preview cards and the per-theme pages
 
 <div align="center">
 

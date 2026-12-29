@@ -179,15 +179,16 @@
 
   /* ───────── Sharing ───────── */
   function linkFor(includeNames) {
+    // Each theme has its own small page (/nye/, /world/ …) so chat apps show that theme's preview card.
     var p = new URLSearchParams();
-    if (state.id !== 'classic') p.set('v', state.id);
     if (state.id === 'world') p.set('lang', state.lang);
     if (includeNames) {
       var f = clean($('in-from').value), to = clean($('in-to').value);
       if (f) p.set('from', f); if (to) p.set('to', to);
     }
     var q = p.toString();
-    return location.origin + location.pathname + (q ? '?' + q : '');
+    var dir = location.pathname.replace(/[^\/]*$/, '') + (state.id === 'classic' ? '' : state.id + '/');
+    return location.origin + dir + (q ? '?' + q : '');
   }
   function shareText() {
     var to = clean($('in-to').value), lead = to ? to + ', ' : '';
