@@ -1,0 +1,489 @@
+{
+ "_verified": "oEmbed re-checked by tools/build_streams.mjs --verify",
+ "live": [
+  {
+   "city": "New York",
+   "flag": "🇺🇸",
+   "off": -5,
+   "tz": "America/New_York",
+   "v": "Nr_8fCMJEjw",
+   "src": "Eyewitness News ABC7NY — LIVE: Times Square New Year's Eve 2027 ball drop in New York City"
+  },
+  {
+   "city": "New York",
+   "flag": "🇺🇸",
+   "off": -5,
+   "tz": "America/New_York",
+   "v": "c9jL9ShV6RI",
+   "src": "FOX 5 New York — New Year's Eve 2027 Livestream: Times Square NYC live cam"
+  },
+  {
+   "city": "New York",
+   "flag": "🇺🇸",
+   "off": -5,
+   "tz": "America/New_York",
+   "v": "1pfJJ2zwwmg",
+   "at": "2026-12-31T23:30:00Z",
+   "src": "Associated Press — New Year’s countdown 2027: LIVE ball drop in New York"
+  },
+  {
+   "city": "New York",
+   "flag": "🇺🇸",
+   "off": -5,
+   "tz": "America/New_York",
+   "v": "h8DWphcqP6E",
+   "src": "EarthCam — EarthCam Live: Times Square South"
+  },
+  {
+   "city": "New York",
+   "flag": "🇺🇸",
+   "off": -5,
+   "tz": "America/New_York",
+   "v": "KHy_n-EMWY8",
+   "src": "EarthCam — EarthCam Live:  Times Square Crossroads (New York City, NY)"
+  },
+  {
+   "city": "London",
+   "flag": "🇬🇧",
+   "off": 0,
+   "tz": "Europe/London",
+   "v": "KmsQLjuSmh0",
+   "src": "Manchester Evening News — WATCH LIVE | London New Year’s Eve fireworks as Big Ben welcomes in 2027"
+  },
+  {
+   "city": "London",
+   "flag": "🇬🇧",
+   "off": 0,
+   "tz": "Europe/London",
+   "v": "0J8WzpWNKJM",
+   "at": "2026-12-31T23:30:00Z",
+   "src": "Associated Press — London fireworks 2027: LIVE New Year countdown in UK"
+  },
+  {
+   "city": "London",
+   "flag": "🇬🇧",
+   "off": 0,
+   "tz": "Europe/London",
+   "v": "VN6wQZNHup8",
+   "at": "2026-12-31T23:30:00Z",
+   "src": "The Sun — LIVE: London rings in 2027 with spectacular New Year's Eve fireworks"
+  },
+  {
+   "city": "London",
+   "flag": "🇬🇧",
+   "off": 0,
+   "tz": "Europe/London",
+   "v": "M-HzzLqE8O0",
+   "at": "2027-01-01T00:00:00Z",
+   "src": "BBC — Happy New Year Live! 🎆 London Fireworks 2027 🔴 BBC"
+  },
+  {
+   "city": "Edinburgh",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "off": 0,
+   "tz": "Europe/London",
+   "v": "mZ7GkPMWHLw",
+   "src": "Manchester Evening News — WATCH LIVE | Edinburgh Hogmanay fireworks 2026: New Year's eve display from Edinburgh Castle"
+  },
+  {
+   "city": "Rio de Janeiro",
+   "flag": "🇧🇷",
+   "off": -3,
+   "tz": "America/Sao_Paulo",
+   "v": "lQU6fAaC4Ks",
+   "src": "Vlog do Carioca — ✅AO VIVO COPACABANA RÉVEILLON 2027 | Rio de Janeiro – A VIRADA MAIS ESPERADA DO MUNDO!"
+  },
+  {
+   "city": "Around the world",
+   "flag": "🌍",
+   "off": null,
+   "tz": null,
+   "v": "hLJcoWuwiXo",
+   "note": "world roundup",
+   "src": "LiveNOW from FOX — WATCH LIVE: New Year's Eve fireworks around the World, Times Square NYE ball drop & more"
+  },
+  {
+   "city": "Around the world",
+   "flag": "🌍",
+   "off": null,
+   "tz": null,
+   "v": "HE_PqF9egwk",
+   "note": "world roundup",
+   "src": "Reuters — LIVE: New Year’s Eve celebrations around the world"
+  },
+  {
+   "city": "Sydney",
+   "flag": "🇦🇺",
+   "off": 11,
+   "tz": "Australia/Sydney",
+   "v": "mz-QvjKEcxs",
+   "replay": true,
+   "len": 13000,
+   "mid": 11926,
+   "src": "ABC Entertainment — New Year's Eve Concert and Fireworks 2026 | LIVE on Sydney Harbour | ABC iview"
+  },
+  {
+   "city": "Sydney",
+   "flag": "🇦🇺",
+   "off": 11,
+   "tz": "Australia/Sydney",
+   "v": "AqN4OWOlQkA",
+   "replay": true,
+   "len": 739,
+   "src": "ABC Entertainment — Sydney Midnight Fireworks LIVE | New Year's Eve 2026 | ABC iview"
+  },
+  {
+   "city": "Auckland",
+   "flag": "🇳🇿",
+   "off": 13,
+   "tz": "Pacific/Auckland",
+   "v": "8H2kdPRK41A",
+   "replay": true,
+   "len": 20406,
+   "mid": 16679,
+   "src": "SkyCity Auckland — SkyCity New Years Eve!"
+  },
+  {
+   "city": "Seoul",
+   "flag": "🇰🇷",
+   "off": 9,
+   "tz": "Asia/Seoul",
+   "v": "iRVuCQgnMi4",
+   "replay": true,
+   "len": 11615,
+   "mid": 10165,
+   "src": "서울시 · Seoul — [🔴LIVE ] 보신각에서 울리는 33번의 종소리! 2026 제야의 종 타종행사"
+  },
+  {
+   "city": "Kyoto",
+   "flag": "🇯🇵",
+   "off": 9,
+   "tz": "Asia/Tokyo",
+   "v": "vrhts1kuPaM",
+   "replay": true,
+   "len": 7539,
+   "src": "Associated Press — Japan New Year 2027: LIVE celebrations in Kyoto"
+  },
+  {
+   "city": "Taipei",
+   "flag": "🇹🇼",
+   "off": 8,
+   "tz": "Asia/Taipei",
+   "v": "eU_FmspT3F4",
+   "replay": true,
+   "len": 6325,
+   "mid": 274,
+   "src": "台視新聞 TTV NEWS — 【完整公開】LIVE 台北101「一起點亮未來」 360秒絢爛迎2027"
+  },
+  {
+   "city": "Hong Kong",
+   "flag": "🇭🇰",
+   "off": 8,
+   "tz": "Asia/Hong_Kong",
+   "v": "EOybH3ijNfE",
+   "replay": true,
+   "len": 1577,
+   "mid": 577,
+   "src": "South China Morning Post — FULL EVENT: Hong Kong welcomes 2027"
+  },
+  {
+   "city": "Bangkok",
+   "flag": "🇹🇭",
+   "off": 7,
+   "tz": "Asia/Bangkok",
+   "v": "gb88OJ8A-IM",
+   "replay": true,
+   "len": 31381,
+   "mid": 25849,
+   "src": "ICONSIAM — 🔴 LIVE | Amazing Thailand Countdown 2027 | 31 DEC"
+  },
+  {
+   "city": "Dubai",
+   "flag": "🇦🇪",
+   "off": 4,
+   "tz": "Asia/Dubai",
+   "v": "e9eUa-Ab06Q",
+   "replay": true,
+   "len": 11900,
+   "mid": 10777,
+   "src": "EmaarDubai — Watch EMAAR NYE27 live from Downtown Dubai, with a special performance by Cirque du Soleil."
+  }
+ ],
+ "lookback": [
+  {
+   "city": "Auckland",
+   "flag": "🇳🇿",
+   "off": 13,
+   "tz": "Pacific/Auckland",
+   "v": "98H8WaIreYk",
+   "mid": 1719,
+   "len": 2281,
+   "src": "The Sun — LIVE: New Year celebrations begin to ring in 2026 with dazzling fireworks in New Zealand"
+  },
+  {
+   "city": "Auckland",
+   "flag": "🇳🇿",
+   "off": 13,
+   "tz": "Pacific/Auckland",
+   "v": "i_zBk3WFHu8",
+   "mid": 10767,
+   "len": 11563,
+   "src": "SkyCity Auckland — SkyCity New Years Eve!"
+  },
+  {
+   "city": "Sydney",
+   "flag": "🇦🇺",
+   "off": 11,
+   "tz": "Australia/Sydney",
+   "v": "J7zSZvTd8eU",
+   "mid": 1428,
+   "len": 2578,
+   "src": "The Sun — LIVE: Australia rings in 2026 with spectacular New Year's Eve fireworks display over Sydney Harbour"
+  },
+  {
+   "city": "Sydney",
+   "flag": "🇦🇺",
+   "off": 11,
+   "tz": "Australia/Sydney",
+   "v": "t8m6-LkbIBU",
+   "len": 1003,
+   "src": "ABC Entertainment — Sydney Midnight Fireworks LIVE | New Year's Eve 2025 | ABC iview"
+  },
+  {
+   "city": "Tokyo",
+   "flag": "🇯🇵",
+   "off": 9,
+   "tz": "Asia/Tokyo",
+   "v": "gsw8XlEjRig",
+   "mid": 2163,
+   "len": 6880,
+   "src": "CNBC-TV18 — Japan New Year 2026 LIVE: Tokyo New Year Countdown | Tokudai-ji Temple New Year Celebrations | N18G"
+  },
+  {
+   "city": "Seoul",
+   "flag": "🇰🇷",
+   "off": 9,
+   "tz": "Asia/Seoul",
+   "v": "mBvMYmYMJTg",
+   "mid": 5399,
+   "len": 7595,
+   "src": "서울시 · Seoul — [ 공식 ] 2025 제야의 종 타종 행사 | 2026 병오년 새해맞이 | K-퍼포먼스 | 트론 댄스 | 시민 합창단 | 크라잉넛🔴4K LIVE | 2025 서울윈터페스타"
+  },
+  {
+   "city": "Seoul",
+   "flag": "🇰🇷",
+   "off": 9,
+   "tz": "Asia/Seoul",
+   "v": "TLmY0EaDxhg",
+   "mid": 1121,
+   "len": 2248,
+   "src": "The Sun — LIVE: Seoul rings in the new year with bell ceremony at Bosingak Pavilion"
+  },
+  {
+   "city": "Taipei",
+   "flag": "🇹🇼",
+   "off": 8,
+   "tz": "Asia/Taipei",
+   "v": "5siQQu4YLYg",
+   "mid": 754,
+   "len": 4960,
+   "src": "台視新聞 TTV NEWS — 【完整公開】LIVE 台北101低煙煙火+光雕秀致敬「隱形英雄」 360秒絢爛迎2026"
+  },
+  {
+   "city": "Taipei",
+   "flag": "🇹🇼",
+   "off": 8,
+   "tz": "Asia/Taipei",
+   "v": "K6JivUrgbSY",
+   "len": 374,
+   "src": "台北101官方頻道 TAIPEI 101 Official YouTube Channel — 2025-2026台北101新年煙火大秀《我們的世代 Gen. TAIWAN》完整記錄"
+  },
+  {
+   "city": "Hong Kong",
+   "flag": "🇭🇰",
+   "off": 8,
+   "tz": "Asia/Hong_Kong",
+   "v": "vG59VwY-eiI",
+   "mid": 958,
+   "len": 1553,
+   "src": "South China Morning Post — FULL EVENT: Hong Kong welcomes 2026"
+  },
+  {
+   "city": "Hong Kong",
+   "flag": "🇭🇰",
+   "off": 8,
+   "tz": "Asia/Hong_Kong",
+   "v": "uQiqS8w_WVM",
+   "mid": 2327,
+   "len": 3554,
+   "src": "The Sun — LIVE: Hong Kong welcomes in 2026 with New Year's Eve celebrations"
+  },
+  {
+   "city": "Bangkok",
+   "flag": "🇹🇭",
+   "off": 7,
+   "tz": "Asia/Bangkok",
+   "v": "p23cQneaJCw",
+   "mid": 26917,
+   "len": 32385,
+   "src": "ICONSIAM — 🔴LIVE | Amazing Thailand Countdown 2026 at River Park ICONSIAM on 31 DEC'25"
+  },
+  {
+   "city": "Bangkok",
+   "flag": "🇹🇭",
+   "off": 7,
+   "tz": "Asia/Bangkok",
+   "v": "HA0EWOwLluU",
+   "mid": 3840,
+   "len": 5900,
+   "src": "The Sun — LIVE: Thailand rings in the New Year with a countdown and fireworks display"
+  },
+  {
+   "city": "Dubai",
+   "flag": "🇦🇪",
+   "off": 4,
+   "tz": "Asia/Dubai",
+   "v": "Dsc14sIpuhw",
+   "len": 1825,
+   "src": "The Sun — LIVE: Dubai welcomes New Year with a stunning fireworks display at the famous Burj Khalifa"
+  },
+  {
+   "city": "Paris",
+   "flag": "🇫🇷",
+   "off": 1,
+   "tz": "Europe/Paris",
+   "v": "J84RBnOK2bo",
+   "mid": 508,
+   "len": 1150,
+   "src": "Associated Press — France New Year 2026: LIVE fireworks in Paris"
+  },
+  {
+   "city": "Paris",
+   "flag": "🇫🇷",
+   "off": 1,
+   "tz": "Europe/Paris",
+   "v": "mIllMP1n3Yc",
+   "len": 1577,
+   "src": "The Sun — LIVE: Paris welcomes 2026 with New Year's Eve fireworks"
+  },
+  {
+   "city": "Paris",
+   "flag": "🇫🇷",
+   "off": 1,
+   "tz": "Europe/Paris",
+   "v": "lqZhFhlgQBw",
+   "len": 1226,
+   "src": "France TV — Le feu d'artifice et le mapping du nouvel an 2026 à Paris en intégralité 🔥"
+  },
+  {
+   "city": "Berlin",
+   "flag": "🇩🇪",
+   "off": 1,
+   "tz": "Europe/Berlin",
+   "v": "w9J1hLYU8xg",
+   "len": 1037,
+   "src": "The Sun — LIVE: Fireworks light up Berlin's Brandenburg Gate for New Year 2026"
+  },
+  {
+   "city": "London",
+   "flag": "🇬🇧",
+   "off": 0,
+   "tz": "Europe/London",
+   "v": "FuzyX3q1crY",
+   "len": 836,
+   "src": "BBC — Happy New Year Live! 🎆 London Fireworks 2026 🔴 BBC"
+  },
+  {
+   "city": "London",
+   "flag": "🇬🇧",
+   "off": 0,
+   "tz": "Europe/London",
+   "v": "70EmLpuDHj4",
+   "len": 1185,
+   "src": "The Sun — LIVE: London welcomes 2026 with huge firework display from Westminster Abbey"
+  },
+  {
+   "city": "Edinburgh",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "off": 0,
+   "tz": "Europe/London",
+   "v": "ETpiQRvPBnI",
+   "mid": 2219,
+   "len": 5924,
+   "src": "Daily Record — NEW YEAR 2026: LIVE Edinburgh Hogmanay celebrations as Scotland bring in the new year with fireworks"
+  },
+  {
+   "city": "Edinburgh",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "off": 0,
+   "tz": "Europe/London",
+   "v": "tNrQpsYLn3M",
+   "len": 1451,
+   "src": "The Sun — LIVE: Hogmanay celebrations  rings in 2026 with New Year's Eve fireworks in Edinburgh"
+  },
+  {
+   "city": "Rio de Janeiro",
+   "flag": "🇧🇷",
+   "off": -3,
+   "tz": "America/Sao_Paulo",
+   "v": "zH9bDh2XF5Q",
+   "len": 6459,
+   "src": "Telemundo English — Rio de Janeiro welcomes 2026 with its iconic fireworks show on the beach | Telemundo English"
+  },
+  {
+   "city": "Rio de Janeiro",
+   "flag": "🇧🇷",
+   "off": -3,
+   "tz": "America/Sao_Paulo",
+   "v": "JsO5vHAYSD8",
+   "len": 983,
+   "src": "Metrópoles — Veja a queima de fogos completa em Copacabana para celebrar 2026"
+  },
+  {
+   "city": "New York",
+   "flag": "🇺🇸",
+   "off": -5,
+   "tz": "America/New_York",
+   "v": "2gnXxRZ4fVA",
+   "mid": 10739,
+   "len": 13470,
+   "src": "CBS New York — Live: New Year's Eve 2026 ball drop countdown in Times Square"
+  },
+  {
+   "city": "New York",
+   "flag": "🇺🇸",
+   "off": -5,
+   "tz": "America/New_York",
+   "v": "ZFuvytV-cuA",
+   "len": 849,
+   "src": "Associated Press — New Year’s countdown 2026: LIVE New York ball drop in Times Square"
+  },
+  {
+   "city": "New York",
+   "flag": "🇺🇸",
+   "off": -5,
+   "tz": "America/New_York",
+   "v": "9XA9VN_XD6I",
+   "len": 25690,
+   "src": "CNBC-TV18 — Times Square NYE 2026 LIVE: New Year’s Eve Ball Drop in Times Square, New York City | USA LIVE |N18G"
+  },
+  {
+   "city": "Las Vegas",
+   "flag": "🇺🇸",
+   "off": -8,
+   "tz": "America/Los_Angeles",
+   "v": "LLo8bXWxCuU",
+   "len": 501,
+   "src": "Associated Press — Las Vegas fireworks 2026 LIVE: Nevada rings in the new year"
+  },
+  {
+   "city": "Las Vegas",
+   "flag": "🇺🇸",
+   "off": -8,
+   "tz": "America/Los_Angeles",
+   "v": "0TViADcrgJg",
+   "len": 37957,
+   "src": "Turn It Up World — LAS VEGAS New Year’s Eve 2026 LIVE Countdown & Fireworks 🎉"
+  }
+ ]
+}

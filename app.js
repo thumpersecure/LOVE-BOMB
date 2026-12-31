@@ -1,4 +1,5 @@
-/* LOVE BOMB — app. Reads LB_THEMES (themes.js) and runs the page. No trackers, no ads, no API calls. */
+/* LOVE BOMB — app. Reads LB_THEMES (themes.js) and runs the page. No trackers, no ads, no API calls.
+ * (The optional NYE city wall, wall.js, is the one place YouTube players appear.) */
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
@@ -48,6 +49,7 @@
     renderHook(); renderTelegram(); renderMoment(); renderDeck(); renderSong();
     FX.setMode(t.particles, t.accent);
     var nudge = $('nye-nudge'); if (nudge) nudge.hidden = id === 'nye';
+    if (window.LBWall) LBWall.theme(id === 'nye');
     if (switching) { Music.switchTo(t.mood); updateUrl(); buildShare(); }
     document.querySelectorAll('.theme-btn').forEach(function (b) { b.setAttribute('aria-current', b.dataset.id === id ? 'true' : 'false'); });
   }
@@ -128,7 +130,7 @@
     var m = $('moment'), left = NYE.getTime() - Date.now();
     if (left <= 0) {
       if (!m.querySelector('.big-year')) {
-        m.innerHTML = '<p class="kicker">Happy New Year</p><div class="big-year">2027</div><p class="muted">Welcome to a new year. Start it the way you mean to go on — loving out loud.</p>';
+        m.innerHTML = '<p class="kicker">Happy New Year</p><div class="big-year">2027</div><p class="muted">Welcome to a new year. Start it the way you mean to go on — loving out loud.</p>' + (document.getElementById('wall') ? '<a class="btn wall-jumpchip" href="#wall">🌍 Watch midnight around the world ↓</a>' : '');
         renderHook();
       }
       if (!celebrated && left > -60000) { celebrated = true; celebrate(); }
@@ -138,7 +140,7 @@
     if (!m.querySelector('.countdown')) {
       m.innerHTML = '<p class="kicker">Countdown to 2027 · your time</p><div class="countdown" role="timer" aria-live="off">' +
         '<div><b id="cd-d"></b><span>days</span></div><div><b id="cd-h"></b><span>hours</span></div><div><b id="cd-m"></b><span>min</span></div><div><b id="cd-s"></b><span>sec</span></div></div>' +
-        '<p class="muted">Keep this open at midnight — it celebrates with you.</p>';
+        '<p class="muted">Keep this open at midnight — it celebrates with you.</p>' + (document.getElementById('wall') ? '<a class="btn wall-jumpchip" href="#wall">🌍 Watch midnight around the world ↓</a>' : '');
     }
     var p = function (n) { return (n < 10 ? '0' : '') + n; };
     $('cd-d').textContent = d; $('cd-h').textContent = p(h); $('cd-m').textContent = p(mi); $('cd-s').textContent = p(se);
@@ -213,7 +215,8 @@
     var p = new URLSearchParams(location.search);
     if (state.id === 'classic') p.delete('v'); else p.set('v', state.id);
     p.delete('country'); if (state.id === 'world') p.set('lang', state.lang); else p.delete('lang');
-    var q = p.toString(); history.replaceState(null, '', location.pathname + (q ? '?' + q : ''));
+    if (state.id !== 'nye') p.delete('wall'); // the city wall lives on the NYE theme only
+    var q = p.toString(); history.replaceState(history.state, '', location.pathname + (q ? '?' + q : '') + location.hash);
   }
 
   /* ───────── Particles: hearts, rainbow, balloons, stars, fireworks ───────── */
@@ -391,8 +394,10 @@
   /* ───────── Wiring ───────── */
   function openBomb() {
     var b = $('open-btn').getBoundingClientRect(), cx = b.left + b.width / 2, cy = b.top + b.height / 2;
-    Music.start(); vibrate([40, 30, 40, 30, 90]);
-    var go = function () { $('message').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' }); };
+    if (window.LBWall && LBWall.loud) Music.unlock(); else Music.start(); // never play the soundtrack over city streams you turned on
+    vibrate([40, 30, 40, 30, 90]);
+    var toWall = state.id === 'nye' && $('wall') && !$('wall').hidden && (location.hash === '#wall' || qs.has('wall'));
+    var go = function () { $(toWall ? 'wall' : 'message').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' }); };
     if (state.id === 'nye' && isNewYear() && !celebrated) { celebrated = true; setTimeout(celebrate, 500); }
     if (state.opened) return go();
     state.opened = true; document.body.classList.add('opened');
@@ -421,7 +426,7 @@
     var d = new Date(), m = d.getMonth(), day = d.getDate();
     if (!((m === 11 && day >= 20) || (m === 0 && day <= 7))) return;
     var b = document.createElement('button'); b.className = 'chip new'; b.id = 'nye-nudge'; b.style.marginBottom = '22px';
-    b.textContent = '🥂 NYE 2027 edition';
+    b.textContent = '🥂 NYE 2027 · live midnights around the world';
     b.addEventListener('click', function () { applyTheme('nye', true); });
     $('gate').insertBefore(b, $('gate').firstChild);
   })();
@@ -443,12 +448,12 @@
   });
   $('copy-btn').addEventListener('click', function () { copy(linkFor(true)).then(function () { toast('Link copied 💌'); }, function () { toast(linkFor(true)); }); });
   document.addEventListener('pointerdown', function (e) {
-    if (e.target.closest('button,a,input,.sheet,.player')) return;
+    if (e.target.closest('button,a,input,.sheet,.player,.wall')) return;
     FX.burst(e.clientX, e.clientY, 12);
   }, { passive: true });
 
   var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }); }, { threshold: .15 }) : null;
   document.querySelectorAll('.reveal').forEach(function (el) { io ? io.observe(el) : el.classList.add('in'); });
 
-  window.LB = { state: state, applyTheme: applyTheme, Music: Music, FX: FX }; // handy for testing in the console
+  window.LB = { state: state, applyTheme: applyTheme, Music: Music, FX: FX, toast: toast }; // handy for testing in the console
 })();

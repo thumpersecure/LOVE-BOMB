@@ -206,7 +206,7 @@ var LB_COUNTRY_LANG = {
  */
 var LB_OG = {
   classic:     { title: 'You’ve been love bombed 💌', desc: 'Someone sent you a love bomb. Open it.', line: 'Someone just sent you a love bomb.' },
-  nye:         { title: 'A New Year’s love bomb for you 🥂', desc: 'Someone is sending you love into 2027. Open it before midnight.', line: 'Someone is sending you love into 2027.', big: '2027', kicker: 'A New Year’s love bomb' },
+  nye:         { title: 'A New Year’s love bomb for you 🥂', desc: 'Watch midnight arrive around the world, live. Someone is sending you love into 2027.', line: 'Someone is sending you love into 2027.', big: '2027', kicker: 'A New Year’s love bomb' },
   friend:      { title: 'A friend sent you a love bomb 🤝', desc: 'No romance — just proof that someone has your back.', line: 'A friend just sent you a love bomb.' },
   kids:        { title: 'Someone sent you a gentle love bomb 🧸', desc: 'Soft, simple and safe for all ages.', line: 'Someone sent you a gentle love bomb.' },
   philly:      { title: 'A love bomb from Philly 💗', desc: 'Love, out loud — from the City of Brotherly Love.', line: 'Someone in Philly sent you a love bomb.', big: 'LOVE' },

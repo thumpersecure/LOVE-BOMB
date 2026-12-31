@@ -1,0 +1,25 @@
+# LOVE BOMB
+
+> A static page for sending someone a short message of love. The New Year's Eve edition (?v=nye) adds a countdown and a wall of live YouTube players of midnight celebrations around the world (NYE 2026 → 2027), plus a "one year ago" view of last year's broadcasts. No accounts, no API keys, no tracking beyond a one-pixel visit counter.
+
+Agents can read the stream list as JSON, hand people ready-made links that open the wall in a chosen state, and — in browsers with WebMCP — drive the wall with page tools.
+
+## For agents
+
+- [Guide for agents](https://thumpersecure.github.io/LOVE-BOMB/agents.md): the JSON feed, the link parameters, the WebMCP tools, honesty rules
+- [Stream list (JSON)](https://thumpersecure.github.io/LOVE-BOMB/streams.json): every city's stream, its midnight in UTC, watch/embed URLs, a ready wall link
+- [The wall](https://thumpersecure.github.io/LOVE-BOMB/?v=nye): live tonight
+- [One year ago](https://thumpersecure.github.io/LOVE-BOMB/?v=nye&wall=lookback): last year's broadcasts
+
+## Link cheat sheet
+
+- `?v=nye&city=London,New%20York` show only these cities
+- `&play=all` start players muted (max 12; fewer on phones)
+- `&sound=London` sound on (the person taps once; browsers require it; iPhone plays one city's sound at a time)
+- `&max=London` open one stream large
+- `&wall=lookback` last year instead of tonight
+
+## Optional
+
+- [Source code](https://github.com/thumpersecure/LOVE-BOMB)
+- [All themes](https://thumpersecure.github.io/LOVE-BOMB/): classic, NYE 2027, friend, kids, around the world (23 languages), LGBTQ+, Philly, NYC, USA, red balloons, Star Wars
