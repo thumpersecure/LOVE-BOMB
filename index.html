@@ -258,6 +258,7 @@ body.playing .eq-bars i{animation:eqb .9s ease-in-out infinite}
 
 /* midnight states */
 .wt[data-state="soon"]{border-color:color-mix(in srgb,var(--accent) 60%,transparent)}
+@media (max-width:480px){.wt:not(.max) .wt-when{white-space:normal;overflow:visible;line-height:1.2}}
 .wt[data-state="soon"] .wt-when{color:var(--accent);font-weight:600}
 .wt[data-state="soon"]:not(.loud) .wt-snd{border-color:var(--accent);color:var(--accent)}
 .wt[data-state="now"]{border-color:var(--accent);animation:wglowt 1.2s ease-in-out infinite}

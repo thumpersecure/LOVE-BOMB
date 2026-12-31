@@ -398,11 +398,13 @@
   }
 
   /* ───────── jump to midnight / back to sync ───────── */
+  /* Not ready yet (still loading, or controls blocked): load again so the embed itself starts at the right second. */
+  function reload(t) { var w = t.sound || t.want; unload(t); if (w) { t.want = true; mark(t, 'pending'); } load(t); tick(); }
   function jump(t) {
     relock();
-    if (view === 'lookback' && t.jumped) { t.jumped = false; t.sync = true; if (!t.p) return load(t); return resync(t, true); }
+    if (view === 'lookback' && t.jumped) { t.jumped = false; t.sync = true; if (!t.ready) return reload(t); return resync(t, true); }
     t.jumped = true;
-    if (!t.p) return load(t);
+    if (!t.ready) return reload(t);
     if (t.ready) try { t.p.seekTo(Math.max(0, (view === 'lookback' ? midPos(t.d) : t.d.mid) - 60), true); t.p.playVideo(); } catch (e) {}
     tick();
   }
@@ -448,7 +450,7 @@
       t.maxBtn.textContent = '▦'; t.maxBtn.setAttribute('aria-label', 'Back to thumbnails');
       var keep = t.root;
       while (keep && keep !== document.body) { // inert everything except the path to this tile
-        Array.prototype.forEach.call(keep.parentNode.children, function (sib) { if (sib !== keep && !sib.inert && sib.tagName !== 'SCRIPT') { sib.inert = true; inerted.push(sib); } });
+        Array.prototype.forEach.call(keep.parentNode.children, function (sib) { if (sib !== keep && !sib.inert && sib.tagName !== 'SCRIPT' && !sib.classList.contains('wall-tap')) { sib.inert = true; inerted.push(sib); } });
         keep = keep.parentNode;
       }
       tiles.forEach(function (x) { if (x !== t && x.ready && !x.sound && x.state === 1) { try { x.p.pauseVideo(); } catch (e) {} pausedForMax.push(x); } }); // nothing plays hidden behind the sheet (except cities you chose to hear)
